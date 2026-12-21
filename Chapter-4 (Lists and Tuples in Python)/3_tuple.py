@@ -1,5 +1,0 @@
-tuple = ( 1, 2, 3 ,4 ,5 , 6)
-tuple1 = tuple.count(3)
-tuple2 = tuple.index(2)
-print(tuple1)
-print(tuple2)
