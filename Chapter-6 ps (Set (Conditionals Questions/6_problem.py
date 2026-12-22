@@ -1,0 +1,19 @@
+marks = int(input("enter your marks :"))
+
+if(marks<=100 and marks>=90):
+    grade = "ex"
+
+elif(marks<=100 and marks>=90):
+    grade = "A"
+elif(marks<=90 and marks>=80):
+    grade = "b"
+elif(marks<=80 and marks>=70):
+    grade = "C"
+elif(marks<=70 and marks>=60):
+    grade = "D"
+elif(marks<=60 and marks>=50):
+    grade = "E"
+elif(marks<=50 ):
+    grade = "F"
+
+print("your grade is :", grade)
